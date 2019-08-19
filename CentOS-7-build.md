@@ -11,5 +11,13 @@ CentOS Linux release 7.6.1810 (Core)
 sudo yum install -y openssl-devel cargo rust
 ```
 * Clone the source
+
+```
+git clone https://github.com/google-apis-rs/apis.git
+```
 * Compile the source code
+
+```
+make tests
+```
 * End
