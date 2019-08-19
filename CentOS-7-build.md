@@ -16,7 +16,7 @@ sudo yum install -y cargo rust
 ```
 sudo yum install -y openssl-devel 
 ```
-* Clone the source
+* Clone the source directly from apis repo using https.
 
 ```
 git clone https://github.com/google-apis-rs/apis.git
