@@ -9,7 +9,12 @@ CentOS Linux release 7.6.1810 (Core)
 * Install rust and cargo
 
 ```
-sudo yum install -y openssl-devel cargo rust
+sudo yum install -y cargo rust
+```
+
+* Install apis depended library
+```
+sudo yum install -y openssl-devel 
 ```
 * Clone the source
 
