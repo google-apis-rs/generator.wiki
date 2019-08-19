@@ -1,3 +1,4 @@
+# Building the rust code
 * OS info
 ```
 [me@centos7t01 ~]$ cat /etc/redhat-release
@@ -21,3 +22,7 @@ git clone https://github.com/google-apis-rs/apis.git
 make tests
 ```
 * End
+
+# Using the apis
+* start
+* end
