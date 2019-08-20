@@ -6,13 +6,13 @@ CentOS Linux release 7.6.1810 (Core)
 [me@centos7t01 ~]$
 
 ```
-* Install rust and cargo
+* Install rust and cargo.
 
 ```
 sudo yum install -y cargo rust
 ```
 
-* Install apis depended library
+* Install some apis depended rpm libraries.
 ```
 sudo yum install -y openssl-devel 
 ```
